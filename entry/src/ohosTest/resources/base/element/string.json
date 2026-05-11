@@ -1,0 +1,7 @@
+{
+  "string": [
+    { "name": "test_module_desc", "value": "Tests for entry module" },
+    { "name": "TestAbility_desc", "value": "Test ability" },
+    { "name": "TestAbility_label", "value": "Tests" }
+  ]
+}

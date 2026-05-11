@@ -1,0 +1,13 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Multica × CloudCLI 双 Tab 入口" },
+    { "name": "EntryAbility_desc", "value": "Multica × CloudCLI 入口 Ability" },
+    { "name": "EntryAbility_label", "value": "Multica" },
+    { "name": "reason_internet", "value": "加载 Multica 与 CloudCLI 在线内容所需。" },
+    { "name": "reason_network_info", "value": "用于检测网络状态、展示离线提示。" },
+    { "name": "tab_multica", "value": "Multica" },
+    { "name": "tab_cloudcli", "value": "CloudCLI" },
+    { "name": "loading_label", "value": "加载中…" },
+    { "name": "empty_label", "value": "暂无内容" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Multica × CloudCLI dual-tab entry" },
+    { "name": "EntryAbility_desc", "value": "Multica × CloudCLI entry ability" },
+    { "name": "EntryAbility_label", "value": "Multica" },
+    { "name": "reason_internet", "value": "Required for loading Multica and CloudCLI web content." },
+    { "name": "reason_network_info", "value": "Detect connectivity to show offline state." },
+    { "name": "tab_multica", "value": "Multica" },
+    { "name": "tab_cloudcli", "value": "CloudCLI" },
+    { "name": "loading_label", "value": "Loading…" },
+    { "name": "empty_label", "value": "No content" }
+  ]
+}

@@ -1,0 +1,3 @@
+PLACEHOLDER — replace with real app icon (1024x1024 PNG) before release.
+The HarmonyOS toolchain expects a PNG named app_icon.png at this path.
+Generate via DevEco Studio → File → New → Image Asset, or drop in a designer-supplied PNG.
